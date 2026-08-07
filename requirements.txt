@@ -1,1 +1,14 @@
-pytest
+# AegisChain Core Framework & State
+langgraph>=0.0.10
+langchain-core>=0.1.0
+pydantic>=2.0.0
+
+# Backend Engineer 4 (Integration & DevOps) & Node 5 (PRManager)
+PyGithub>=2.1.1
+fastapi>=0.100.0
+uvicorn>=0.20.0
+httpx>=0.24.0
+
+# Testing & Continuous Integration
+pytest>=7.0.0
+flake8>=6.0.0
