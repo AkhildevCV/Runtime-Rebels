@@ -1,0 +1,1975 @@
+{
+  "pipeline_id": "fc8db578-7ef3-4d9d-a868-d515c6e219b1",
+  "repository_url": null,
+  "local_path": "D:\\skynet_v2",
+  "branch": null,
+  "commit_sha": null,
+  "repository": {
+    "url": null,
+    "local_path": "D:\\skynet_v2",
+    "name": "skynet_v2",
+    "branch": null,
+    "commit_sha": null,
+    "is_git_repository": false
+  },
+  "files": [
+    {
+      "path": "backend\\__init__.py",
+      "extension": ".py",
+      "size_bytes": 0,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\api\\__init__.py",
+      "extension": ".py",
+      "size_bytes": 0,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\data\\huey_tasks.db",
+      "extension": ".db",
+      "size_bytes": 36864,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "backend\\database.py",
+      "extension": ".py",
+      "size_bytes": 4645,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\master.py",
+      "extension": ".py",
+      "size_bytes": 24135,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\ml\\__init__.py",
+      "extension": ".py",
+      "size_bytes": 133,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\ml\\capability_scorer.py",
+      "extension": ".py",
+      "size_bytes": 7723,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\network\\__init__.py",
+      "extension": ".py",
+      "size_bytes": 563,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\network\\discovery.py",
+      "extension": ".py",
+      "size_bytes": 10168,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\render_engine.py",
+      "extension": ".py",
+      "size_bytes": 11998,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\render_tasks.py",
+      "extension": ".py",
+      "size_bytes": 19545,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\scheduler\\__init__.py",
+      "extension": ".py",
+      "size_bytes": 202,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\scheduler\\ga_scheduler.py",
+      "extension": ".py",
+      "size_bytes": 15495,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\tasks\\__init__.py",
+      "extension": ".py",
+      "size_bytes": 47,
+      "category": "SOURCE"
+    },
+    {
+      "path": "backend\\tasks\\queue.py",
+      "extension": ".py",
+      "size_bytes": 444,
+      "category": "SOURCE"
+    },
+    {
+      "path": "data\\frames\\.gitkeep",
+      "extension": "",
+      "size_bytes": 0,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "data\\jobs\\.gitkeep",
+      "extension": "",
+      "size_bytes": 0,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "data\\output\\.gitkeep",
+      "extension": "",
+      "size_bytes": 0,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "data\\skynet.db",
+      "extension": ".db",
+      "size_bytes": 65536,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "data\\workers\\.gitkeep",
+      "extension": "",
+      "size_bytes": 0,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "frontend\\static\\.gitkeep",
+      "extension": "",
+      "size_bytes": 0,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "frontend\\static\\css\\main.css",
+      "extension": ".css",
+      "size_bytes": 28287,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "frontend\\templates\\.gitkeep",
+      "extension": "",
+      "size_bytes": 0,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "frontend\\templates\\index.html",
+      "extension": ".html",
+      "size_bytes": 18624,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "game.py",
+      "extension": ".py",
+      "size_bytes": 8277,
+      "category": "SOURCE"
+    },
+    {
+      "path": "requirements.txt",
+      "extension": ".txt",
+      "size_bytes": 274,
+      "category": "MANIFEST"
+    },
+    {
+      "path": "scripts\\.gitkeep",
+      "extension": "",
+      "size_bytes": 0,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "workers\\.gitkeep",
+      "extension": "",
+      "size_bytes": 0,
+      "category": "UNKNOWN"
+    },
+    {
+      "path": "workers\\worker.py",
+      "extension": ".py",
+      "size_bytes": 12955,
+      "category": "SOURCE"
+    }
+  ],
+  "scanner_warnings": [
+    "Directory is not a Git repository."
+  ],
+  "project_analysis": null,
+  "dependencies": [
+    {
+      "name": "flask",
+      "version": "==3.0.3",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "BSD-3-Clause",
+      "purl": null
+    },
+    {
+      "name": "flask-socketio",
+      "version": "==5.3.6",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "MIT",
+      "purl": null
+    },
+    {
+      "name": "flask-cors",
+      "version": "==4.0.0",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "MIT",
+      "purl": null
+    },
+    {
+      "name": "honcho",
+      "version": "==1.1.0",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "MIT",
+      "purl": null
+    },
+    {
+      "name": "huey",
+      "version": "==2.5.0",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "MIT",
+      "purl": null
+    },
+    {
+      "name": "requests",
+      "version": "==2.31.0",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "Apache-2.0",
+      "purl": null
+    },
+    {
+      "name": "numpy",
+      "version": "==1.26.4",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "BSD-3-Clause",
+      "purl": null
+    },
+    {
+      "name": "scikit-learn",
+      "version": "==1.4.2",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "BSD-3-Clause",
+      "purl": null
+    },
+    {
+      "name": "psutil",
+      "version": "==5.9.8",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "BSD-3-Clause",
+      "purl": null
+    },
+    {
+      "name": "eventlet",
+      "version": "==0.36.1",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "MIT",
+      "purl": null
+    },
+    {
+      "name": "python-socketio",
+      "version": "==5.11.2",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "MIT",
+      "purl": null
+    },
+    {
+      "name": "werkzeug",
+      "version": "==3.0.3",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "BSD-3-Clause",
+      "purl": null
+    },
+    {
+      "name": "click",
+      "version": "==8.1.7",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "BSD-3-Clause",
+      "purl": null
+    },
+    {
+      "name": "colorama",
+      "version": "==0.4.6",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "BSD-3-Clause",
+      "purl": null
+    },
+    {
+      "name": "tqdm",
+      "version": "==4.66.4",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "MPL-2.0 AND MIT",
+      "purl": null
+    },
+    {
+      "name": "Pillow",
+      "version": "==10.3.0",
+      "ecosystem": "PyPI",
+      "direct": true,
+      "dependency_type": "RUNTIME",
+      "source_file": "D:\\skynet_v2\\requirements.txt",
+      "license": "MIT-CMU",
+      "purl": null
+    }
+  ],
+  "sbom": {
+    "format": "INTERNAL",
+    "version": "1.0",
+    "components": [
+      {
+        "name": "flask",
+        "version": "==3.0.3",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/flask@3.0.3",
+        "license": null
+      },
+      {
+        "name": "flask-socketio",
+        "version": "==5.3.6",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/flask-socketio@5.3.6",
+        "license": null
+      },
+      {
+        "name": "flask-cors",
+        "version": "==4.0.0",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/flask-cors@4.0.0",
+        "license": null
+      },
+      {
+        "name": "honcho",
+        "version": "==1.1.0",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/honcho@1.1.0",
+        "license": null
+      },
+      {
+        "name": "huey",
+        "version": "==2.5.0",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/huey@2.5.0",
+        "license": null
+      },
+      {
+        "name": "requests",
+        "version": "==2.31.0",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/requests@2.31.0",
+        "license": null
+      },
+      {
+        "name": "numpy",
+        "version": "==1.26.4",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/numpy@1.26.4",
+        "license": null
+      },
+      {
+        "name": "scikit-learn",
+        "version": "==1.4.2",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/scikit-learn@1.4.2",
+        "license": null
+      },
+      {
+        "name": "psutil",
+        "version": "==5.9.8",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/psutil@5.9.8",
+        "license": null
+      },
+      {
+        "name": "eventlet",
+        "version": "==0.36.1",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/eventlet@0.36.1",
+        "license": null
+      },
+      {
+        "name": "python-socketio",
+        "version": "==5.11.2",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/python-socketio@5.11.2",
+        "license": null
+      },
+      {
+        "name": "werkzeug",
+        "version": "==3.0.3",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/werkzeug@3.0.3",
+        "license": null
+      },
+      {
+        "name": "click",
+        "version": "==8.1.7",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/click@8.1.7",
+        "license": null
+      },
+      {
+        "name": "colorama",
+        "version": "==0.4.6",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/colorama@0.4.6",
+        "license": null
+      },
+      {
+        "name": "tqdm",
+        "version": "==4.66.4",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/tqdm@4.66.4",
+        "license": null
+      },
+      {
+        "name": "Pillow",
+        "version": "==10.3.0",
+        "ecosystem": "PyPI",
+        "purl": "pkg:pypi/pillow@10.3.0",
+        "license": null
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-27205",
+      "advisory_id": null,
+      "package_name": "flask",
+      "current_version": "==3.0.3",
+      "patched_version": "3.1.3",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Flask is a web server gateway interface (WSGI) web application framework. In versions 3.1.2 and below, when the session object is accessed, Flask should set the Vary: Cookie header., resulting in a Use of Cache Containing Sensitive Information vulnerability. The logic instructs caches not to cache the response, as it may contain information specific to a logged in user. This is handled in most cases, but some forms of access such as the Python in operator were overlooked. The severity and risk depend on the application being hosted behind a caching proxy that doesn't ignore responses with cookies, not setting a Cache-Control header to mark pages as private or non-cacheable, and accessing the session in a way that only touches keys without reading values or mutating the session. The issue has been fixed in version 3.1.3.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-6866",
+      "advisory_id": null,
+      "package_name": "flask-cors",
+      "current_version": "==4.0.0",
+      "patched_version": "6.0.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Flask-CORS vulnerable to Improper Handling of Case Sensitivity",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-6839",
+      "advisory_id": null,
+      "package_name": "flask-cors",
+      "current_version": "==4.0.0",
+      "patched_version": "6.0.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Flask-CORS improper regex path matching vulnerability",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-1681",
+      "advisory_id": null,
+      "package_name": "flask-cors",
+      "current_version": "==4.0.0",
+      "patched_version": null,
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "corydolphin/flask-cors is vulnerable to log injection when the log level is set to debug. An attacker can inject fake log entries into the log file by sending a specially crafted GET request containing a CRLF sequence in the request path. This vulnerability allows attackers to corrupt log files, potentially covering tracks of other attacks, confusing log post-processing tools, and forging log entries. The issue is due to improper output neutralization for logs.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-6844",
+      "advisory_id": null,
+      "package_name": "flask-cors",
+      "current_version": "==4.0.0",
+      "patched_version": "6.0.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Flask-CORS allows for inconsistent CORS matching",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-6221",
+      "advisory_id": null,
+      "package_name": "flask-cors",
+      "current_version": "==4.0.0",
+      "patched_version": "4.0.2",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "A vulnerability in corydolphin/flask-cors up to version 4.0.1 allows the `Access-Control-Allow-Private-Network` CORS header to be set to true by default, without any configuration option. This behavior can expose private network resources to unauthorized external access, leading to significant security risks such as data breaches, unauthorized access to sensitive information, and potential network intrusions.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-47081",
+      "advisory_id": null,
+      "package_name": "requests",
+      "current_version": "==2.31.0",
+      "patched_version": "2.32.4",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-35195",
+      "advisory_id": null,
+      "package_name": "requests",
+      "current_version": "==2.31.0",
+      "patched_version": "2.32.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Requests `Session` object does not verify requests after making first request with verify=False",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-25645",
+      "advisory_id": null,
+      "package_name": "requests",
+      "current_version": "==2.31.0",
+      "patched_version": "2.33.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Requests is a HTTP library. Prior to version 2.33.0, the `requests.utils.extract_zipped_paths()` utility function uses a predictable filename when extracting files from zip archives into the system temporary directory. If the target file already exists, it is reused without validation. A local attacker with write access to the temp directory could pre-create a malicious file that would be loaded in place of the legitimate one. Standard usage of the Requests library is not affected by this vulnerability. Only applications that call `extract_zipped_paths()` directly are impacted. Starting in version 2.33.0, the library extracts files to a non-deterministic location. If developers are unable to upgrade, they can set `TMPDIR` in their environment to a directory with restricted write access.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-5206",
+      "advisory_id": null,
+      "package_name": "scikit-learn",
+      "current_version": "==1.4.2",
+      "patched_version": "70ca21f106b603b611da73012c9ade7cd8e438b8",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "A sensitive data leakage vulnerability was identified in scikit-learn's TfidfVectorizer, specifically in versions up to and including 1.4.1.post1, which was fixed in version 1.5.0. The vulnerability arises from the unexpected storage of all tokens present in the training data within the `stop_words_` attribute, rather than only storing the subset of tokens required for the TF-IDF technique to function. This behavior leads to the potential leakage of sensitive information, as the `stop_words_` attribute could contain tokens that were meant to be discarded and not stored, such as passwords or keys. The impact of this vulnerability varies based on the nature of the data being processed by the vectorizer.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2025-58068",
+      "advisory_id": null,
+      "package_name": "eventlet",
+      "current_version": "==0.36.1",
+      "patched_version": "0.40.3",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Eventlet affected by HTTP request smuggling in unparsed trailers",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-48804",
+      "advisory_id": null,
+      "package_name": "python-socketio",
+      "current_version": "==5.11.2",
+      "patched_version": "5.16.2",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "python-socketio: Binary attachment accumulation can cause denial of service",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2025-61765",
+      "advisory_id": null,
+      "package_name": "python-socketio",
+      "current_version": "==5.11.2",
+      "patched_version": "5.14.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "python-socketio vulnerable to arbitrary Python code execution (RCE) through malicious pickle deserialization in certain multi-server deployments",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-27199",
+      "advisory_id": null,
+      "package_name": "werkzeug",
+      "current_version": "==3.0.3",
+      "patched_version": "3.1.6",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Werkzeug is a comprehensive WSGI web application library. Versions 3.1.5 and below, the safe_join function allows Windows device names as filenames if preceded by other path segments. This was previously reported as GHSA-hgf8-39gv-g3f2, but the added filtering failed to account for the fact that safe_join accepts paths with multiple segments, such as example/NUL. The function send_from_directory uses safe_join to safely serve files at user-specified paths under a directory. If the application is running on Windows, and the requested path ends with a special device name, the file will be opened successfully, but reading will hang indefinitely. This issue has been fixed in version 3.1.6.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-21860",
+      "advisory_id": null,
+      "package_name": "werkzeug",
+      "current_version": "==3.0.3",
+      "patched_version": "3.1.5",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": " Werkzeug safe_join() allows Windows special device names with compound extensions",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-49766",
+      "advisory_id": null,
+      "package_name": "werkzeug",
+      "current_version": "==3.0.3",
+      "patched_version": "3.0.6",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Werkzeug safe_join not safe on Windows",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2025-66221",
+      "advisory_id": null,
+      "package_name": "werkzeug",
+      "current_version": "==3.0.3",
+      "patched_version": "3.1.4",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Werkzeug safe_join() allows Windows special device names",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2024-49767",
+      "advisory_id": null,
+      "package_name": "werkzeug",
+      "current_version": "==3.0.3",
+      "patched_version": "3.0.6",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Werkzeug possible resource exhaustion when parsing file data in forms",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-7246",
+      "advisory_id": null,
+      "package_name": "click",
+      "current_version": "==8.1.7",
+      "patched_version": "8.3.3",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pallets Click, versions 8.3.2 and below, contain a command injection vulnerability in the click.edit() function, allowing attackers to pass arbitrary OS commands from an unprivileged account.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-55379",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to 12.3.0, PIL/BdfFontFile.py bdf_char() read the BBX width and height field from a BDF font file and passed attacker-controlled dimensions to Image.new() without calling Image._decompression_bomb_check(), bypassing Pillow's documented decompression bomb protection and allowing excessive memory allocation. This issue is fixed in version 12.3.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-55798",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to 12.3.0, WindowsViewer.get_command() constructed a cmd.exe shell command by directly embedding a file path into an f-string without escaping and passed the result to subprocess.Popen(..., shell=True), allowing shell metacharacters in the file path to inject arbitrary cmd.exe commands. This issue is fixed in version 12.3.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-54060",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to 12.3.0, PIL/FontFile.py FontFile.compile() assembled per-glyph images into a combined bitmap with Image.new(\"1\", (xsize, ysize)) without calling Image._decompression_bomb_check(), allowing a font to trigger excessive allocation during conversion or saving. This issue is fixed in version 12.3.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-54058",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files)",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-59199",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow public image coordinate APIs can trigger a native heap out-of-bounds write when given coordinates near the signed 32-bit integer limits in Image.paste(), Image.crop(), or Image.alpha_composite(). This issue is fixed in version 12.3.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-54059",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to 12.3.0, PIL/PcfFontFile.py _load_bitmaps() read glyph dimensions from the PCF METRICS section and passed them directly to Image.frombytes() without calling Image._decompression_bomb_check(), allowing crafted PCF font data to cause excessive memory allocation. This issue is fixed in version 12.3.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-59205",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-25990",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.1.1",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. From 10.3.0 to before 12.1.1, an out-of-bounds write may be triggered when loading a specially crafted PSD image. This vulnerability is fixed in 12.1.1.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-59198",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-59200",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode()",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-55380",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to 12.3.0, PIL/GdImageFile.py GdImageFile._open() read image dimensions from the GD 2.x header and stored them in self._size without calling Image._decompression_bomb_check(), allowing a crafted .gd file to trigger excessive C-heap allocation when loaded. This issue is fixed in version 12.3.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-42311",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.2.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. From version 10.3.0 to before version 12.2.0, processing a malicious PSD file could lead to memory corruption, potentially resulting in a crash or arbitrary code execution. This issue has been patched in version 12.2.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-42310",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.2.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-59204",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-40192",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.2.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Versions 10.3.0 through 12.1.1 did not limit the amount of GZIP-compressed data read when decoding a FITS image, making them vulnerable to decompression bomb attacks. A specially crafted FITS file could cause unbounded memory consumption, leading to denial of service (OOM crash or severe performance degradation). If users are unable to immediately upgrade, they should only open specific image formats, excluding FITS, as a workaround.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-42308",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.2.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to version 12.2.0, if a font advances for each glyph by an exceeding large amount, when Pillow keeps track of the current position, it may lead to an integer overflow. This issue has been patched in version 12.2.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    },
+    {
+      "cve_id": "CVE-2026-59197",
+      "advisory_id": null,
+      "package_name": "Pillow",
+      "current_version": "==10.3.0",
+      "patched_version": "12.3.0",
+      "severity": "UNKNOWN",
+      "cvss_score": null,
+      "epss_score": null,
+      "summary": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's public rank-filter API can trigger a native heap out-of-bounds write when given a very large odd filter size because ImageFilter.RankFilter.filter() calls image.expand(size // 2, size // 2) before rank-filter size validation and ImagingExpand() computes output dimensions with unchecked signed int arithmetic. This issue is fixed in version 12.3.0.",
+      "source": "OSV",
+      "aliases": [],
+      "references": [],
+      "affected_ranges": []
+    }
+  ],
+  "vulnerability_warnings": [],
+  "code_analysis_warnings": [],
+  "reachability": [
+    {
+      "vulnerability_id": "CVE-2026-27205",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\master.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'flask' at source line 16",
+        "Reference to 'flask' at source line 19",
+        "Dependency 'flask' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-6866",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\master.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'flask-cors' at source line 18",
+        "Reference to 'flask-cors' at source line 20",
+        "Dependency 'flask-cors' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-6839",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\master.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'flask-cors' at source line 18",
+        "Reference to 'flask-cors' at source line 20",
+        "Dependency 'flask-cors' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-1681",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\master.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'flask-cors' at source line 18",
+        "Reference to 'flask-cors' at source line 20",
+        "Dependency 'flask-cors' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-6844",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\master.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'flask-cors' at source line 18",
+        "Reference to 'flask-cors' at source line 20",
+        "Dependency 'flask-cors' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-6221",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\master.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'flask-cors' at source line 18",
+        "Reference to 'flask-cors' at source line 20",
+        "Dependency 'flask-cors' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-47081",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\network\\discovery.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'requests' at source line 277",
+        "Reference to 'requests' at source line 15",
+        "Dependency 'requests' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-35195",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\network\\discovery.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'requests' at source line 277",
+        "Reference to 'requests' at source line 15",
+        "Dependency 'requests' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-25645",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\network\\discovery.py",
+        "workers\\worker.py"
+      ],
+      "evidence": [
+        "Reference to 'requests' at source line 277",
+        "Reference to 'requests' at source line 15",
+        "Dependency 'requests' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-5206",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'scikit-learn' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2025-58068",
+      "status": "REACHABLE",
+      "confidence": 0.9,
+      "call_path": [
+        "backend\\master.py"
+      ],
+      "evidence": [
+        "Reference to 'eventlet' at source line 58",
+        "Dependency 'eventlet' appears in requirements.txt"
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-48804",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'python-socketio' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2025-61765",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'python-socketio' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-27199",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'werkzeug' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-21860",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'werkzeug' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-49766",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'werkzeug' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2025-66221",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'werkzeug' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2024-49767",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'werkzeug' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-7246",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'click' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-55379",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-55798",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-54060",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-54058",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-59199",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-54059",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-59205",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-25990",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-59198",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-59200",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-55380",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-42311",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-42310",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-59204",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-40192",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-42308",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    },
+    {
+      "vulnerability_id": "CVE-2026-59197",
+      "status": "INDETERMINATE_DYNAMIC",
+      "confidence": 0.45,
+      "call_path": [],
+      "evidence": [
+        "Dependency 'Pillow' appears in requirements.txt",
+        "Dependency is present in a manifest but no direct source import was found."
+      ]
+    }
+  ],
+  "risk_assessments": [
+    {
+      "vulnerability_id": "CVE-2026-27205",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 3.1.3"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-6866",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 6.0.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-6839",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 6.0.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-6844",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 6.0.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-6221",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 4.0.2"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-47081",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 2.32.4"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-35195",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 2.32.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-25645",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 2.33.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2025-58068",
+      "risk_score": 28.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 28.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "Known patched version: 0.40.3"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-1681",
+      "risk_score": 25.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 25.0. Original vulnerability severity was UNKNOWN. Reachable application code was found.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Vulnerable dependency is directly referenced by application code.",
+        "No patched version was identified."
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-5206",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 70ca21f106b603b611da73012c9ade7cd8e438b8"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-48804",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 5.16.2"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2025-61765",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 5.14.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-27199",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 3.1.6"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-21860",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 3.1.5"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-49766",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 3.0.6"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2025-66221",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 3.1.4"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2024-49767",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 3.0.6"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-7246",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 8.3.3"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-55379",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-55798",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-54060",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-54058",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-59199",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-54059",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-59205",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-25990",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.1.1"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-59198",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-59200",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-55380",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-42311",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.2.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-42310",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.2.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-59204",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-40192",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.2.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-42308",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.2.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    },
+    {
+      "vulnerability_id": "CVE-2026-59197",
+      "risk_score": 18.0,
+      "severity": "LOW",
+      "reasoning": "Risk score 18.0. Original vulnerability severity was UNKNOWN. Direct reachability was not established.",
+      "evidence": [
+        "Base severity score: 10.0",
+        "Static analysis could not establish reachability with confidence.",
+        "Known patched version: 12.3.0"
+      ],
+      "exploitability_score": 0.0,
+      "reachability_score": 0.0,
+      "exposure_score": 0.0
+    }
+  ],
+  "patches": [],
+  "test_results": [
+    {
+      "passed": false,
+      "command": "",
+      "exit_code": -1,
+      "stdout": "",
+      "stderr": "No supported test framework was detected.",
+      "duration_seconds": 0.0,
+      "tests_total": 0,
+      "tests_passed": 0,
+      "tests_failed": 0,
+      "environment": null
+    },
+    {
+      "passed": false,
+      "command": "",
+      "exit_code": -1,
+      "stdout": "",
+      "stderr": "No supported test framework was detected.",
+      "duration_seconds": 0.0,
+      "tests_total": 0,
+      "tests_passed": 0,
+      "tests_failed": 0,
+      "environment": null
+    }
+  ],
+  "validation_results": [],
+  "tests_passed": false,
+  "retry_count": 2,
+  "failed_agents": [],
+  "errors": [],
+  "approval_required": false,
+  "approved": null,
+  "pr_url": null,
+  "artifacts": [],
+  "audit_log": [
+    "ScannerAgent: scanned repository 'skynet_v2' (29 files)",
+    "DependencyAgent: discovered 16 direct dependencies",
+    "SBOMAgent: generated internal SBOM with 16 components",
+    "VulnerabilityAgent: discovered 36 vulnerabilities (0 critical, 0 high)",
+    "LicenseAgent: analyzed 16 dependencies; 0 unknown licenses; 0 copyleft licenses",
+    "ReachabilityAgent: analyzed 36 vulnerabilities",
+    "RiskAgent: scored 36 vulnerabilities; 0 critical and 0 high risk",
+    "RemediationAgent: generated 0 patch proposals",
+    "QAAgent: no test framework detected",
+    "RemediationAgent: generated 0 patch proposals",
+    "QAAgent: no test framework detected",
+    "[pipeline=fc8db578-7ef3-4d9d-a868-d515c6e219b1] Pipeline stopped."
+  ]
+}
