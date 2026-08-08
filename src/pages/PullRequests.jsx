@@ -1,0 +1,23 @@
+import { useState } from "react";
+import { Check, ExternalLink, GitPullRequest, X } from "lucide-react";
+import AppShell from "../components/AppShell";
+import { Badge, Card, Header } from "../components/PageUi";
+
+const GITHUB_PULLS_URL = "https://github.com/pulls";
+
+export default function PullRequests({ onNavigate, pullRequests = [] }) {
+  const [selectedPullRequest, setSelectedPullRequest] = useState(null);
+  const [reviewed, setReviewed] = useState({});
+  const statusFor = (pullRequest) => reviewed[pullRequest.number] || pullRequest.status;
+
+  return <AppShell activePage="Pull Requests" onNavigate={onNavigate}>
+    <Header title="Pull Requests" description="AI-generated remediation changes ready for your review." action={<a href={GITHUB_PULLS_URL} target="_blank" rel="noreferrer" className="inline-flex gap-2 items-center border border-[var(--border)] px-4 py-2.5 rounded-xl text-sm hover:bg-white/5"><ExternalLink size={16} />Open GitHub</a>} />
+    {pullRequests.length === 0 ? <Card className="p-10 text-center"><GitPullRequest className="mx-auto text-[var(--text-secondary)]" size={28} /><h3 className="mt-4 font-semibold">No pull requests yet</h3><p className="mt-2 text-sm text-[var(--text-secondary)]">Create a patch from a vulnerability to see it here.</p></Card> : <div className="space-y-4">{pullRequests.map((pullRequest) => { const status = statusFor(pullRequest); return <Card className="p-5" key={pullRequest.number}><div className="flex flex-wrap justify-between gap-4"><div className="flex gap-4"><div className="w-10 h-10 rounded-xl bg-purple-500/15 grid place-items-center"><GitPullRequest className="text-purple-400" size={19} /></div><div><h3 className="font-medium">{pullRequest.number} - {pullRequest.title}</h3><p className="text-sm text-[var(--text-secondary)] mt-1">Opened by {pullRequest.author} - {pullRequest.time}</p></div></div><div className="flex gap-3 items-center"><Badge tone={status === "Merged" || status === "Approved" ? "green" : status === "Open" ? "cyan" : "gray"}>{status}</Badge><button type="button" onClick={() => setSelectedPullRequest(pullRequest)} className="text-sm text-cyan-300 hover:text-cyan-200">Review</button></div></div></Card>; })}</div>}
+    {selectedPullRequest && <ReviewPanel pullRequest={selectedPullRequest} status={statusFor(selectedPullRequest)} onClose={() => setSelectedPullRequest(null)} onApprove={() => { setReviewed((current) => ({ ...current, [selectedPullRequest.number]: "Approved" })); }} />}
+  </AppShell>;
+}
+
+function ReviewPanel({ pullRequest, status, onClose, onApprove }) {
+  const isMerged = status === "Merged";
+  return <div role="dialog" aria-modal="true" aria-labelledby="review-title" className="fixed inset-0 z-30 flex justify-end bg-slate-950/70 backdrop-blur-sm"><section className="h-full w-full max-w-xl overflow-y-auto border-l border-[var(--border)] bg-[var(--bg-secondary)] p-6 shadow-2xl"><div className="flex items-start justify-between gap-4"><div><Badge tone={isMerged || status === "Approved" ? "green" : "cyan"}>{status}</Badge><h2 id="review-title" className="mt-3 text-xl font-semibold">{pullRequest.number} - {pullRequest.title}</h2><p className="mt-1 text-sm text-[var(--text-secondary)]">Opened by {pullRequest.author} {pullRequest.time}</p></div><button type="button" onClick={onClose} aria-label="Close review" className="text-[var(--text-secondary)] hover:text-white"><X size={20} /></button></div><Card className="mt-6 p-5"><h3 className="font-medium">AI remediation summary</h3><p className="mt-3 text-sm leading-6 text-[var(--text-secondary)]">This pull request updates the affected dependency to its recommended secure version and includes a generated validation plan. Review the changes in GitHub before merging.</p><div className="mt-5 grid grid-cols-2 gap-4 text-sm"><div><p className="text-[var(--text-secondary)]">Author</p><p className="mt-1 font-medium">{pullRequest.author}</p></div><div><p className="text-[var(--text-secondary)]">Status</p><p className="mt-1 font-medium">{status}</p></div></div></Card><div className="mt-6 flex flex-wrap gap-3"><a href={GITHUB_PULLS_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-[var(--border)] px-4 py-3 text-sm hover:bg-white/5"><ExternalLink size={16} />Open in GitHub</a>{!isMerged && status !== "Approved" && <button type="button" onClick={onApprove} className="inline-flex items-center gap-2 rounded-xl bg-cyan-500 px-4 py-3 text-sm font-semibold text-slate-950 hover:bg-cyan-400"><Check size={16} />Approve review</button>}<button type="button" onClick={onClose} className="px-4 py-3 text-sm text-[var(--text-secondary)] hover:text-white">Close</button></div></section></div>;
+}
